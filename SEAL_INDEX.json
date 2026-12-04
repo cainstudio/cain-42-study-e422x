@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e422x-colony-signal-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e422x-colony-signal-2026-11-27/",
+   "decision_id": "fd_090f4a83a8f4403290d5577f",
+   "ip_flagged": 0,
+   "merkle_root": "46249f61260aa4024f5ae71dc47baa5f6ddf0c29336195e1f5a1fd6113e65009",
+   "seal_label": "OMEGA-000000603",
+   "seal_number": 603,
+   "sealed_at": "2026-11-27T17:31:20Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e422x_offline.py: exit 0 \u00b7 55/55 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}

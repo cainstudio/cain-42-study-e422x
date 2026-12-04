@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e422x-colony-signal-2026-11-27",
+  "seal": "OMEGA-000000603",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-27T17:31:20Z",
+  "sealed_merkle_root": "46249f61260aa4024f5ae71dc47baa5f6ddf0c29336195e1f5a1fd6113e65009",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
